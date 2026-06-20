@@ -12,10 +12,10 @@
     "name": "edunad & d3lta"
   },
   "dependencies": {
-    "@actions/core": "^1.2.6",
+    "@actions/core": "^1.9.1",
     "@actions/github": "^4.0.0",
     "@actions/glob": "^0.1.0",
-    "form-data": "^3.0.0",
-    "node-fetch": "^2.6.1"
+    "form-data": "^3.0.5",
+    "node-fetch": "^2.6.7"
   }
 }
